@@ -2,6 +2,10 @@
 
 Companion code for the paper *A Technical Introduction to Quantum Neural Networks* (Ugail, 2026).
 
+
+<img width="1308" height="407" alt="image" src="https://github.com/user-attachments/assets/0b88dd0e-2deb-46cc-b4c9-56abf0b60d55" />
+
+
 This repository contains a single self-contained Jupyter notebook, `qnn_companion.ipynb`, which builds a minimal quantum neural network on a synthetic binary classification task and runs four short controlled experiments that correspond to specific claims made in the paper. The notebook is pedagogical rather than competitive. It is not intended to demonstrate quantum advantage, and it is deliberately small enough to run to completion in a few minutes on a standard laptop CPU.
 
 ## What the notebook does
